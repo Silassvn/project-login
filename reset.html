@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <title>Refazer senha</title>
+</head>
+<body>
+
+
+    <div>
+        <h2>Refazer senha</h2>
+        <p>Antes de mudar sua senha, precisamos confirmar sua identidade:</p>
+
+        <input type="text" placeholder="Qual é seu nome ?" id="nome-reset">
+        <input type="number" placeholder="Qual sua idade ?" id="idade-reset">
+        <br><br>
+        <input type="text" placeholder="Digite sua senha antiga:" id="senha-antiga">
+        <input type="number" placeholder="Código de segurança:" id="seguranca">
+
+        <p id="msg-reset"></p>
+        
+        <button id="button-reset" onclick="reset()">Validar Dados</button>
+        <button onclick="window.location.href='index.html'">Voltar</button>
+    </div>
+
+    <div id="container-nova-senha" style="display: none; margin-top: 20px; padding: 15px; border: 1px solid #ccc;">
+        <h3>Definir Nova Senha</h3>
+        <input type="text" id="nova-senha-valor" placeholder="Digite a nova senha">
+        <button onclick="salvarNovaSenha()">Confirmar Alteração</button>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>

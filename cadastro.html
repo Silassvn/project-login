@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <title>Cadastro</title>
+</head>
+<body>
+
+
+    <div>       
+
+        <h2>Cadastro</h2>
+
+        <input type="text" placeholder="Digite seu nome:" id = "new-user">
+        <input type="number" placeholder="Qual sua idade ?" id = "new-idade">
+        <input type="text" placeholder="Digite uma senha:" id = "new-senha">
+         <p>Cadastre um codigo de segurança caso esqueça a senha da sua conta</p>
+        <input type="number" placeholder="Digite um codigo:" id = "new-codigo">
+        <BR></BR>
+        <button id = "salvar" onclick = "cadastrar()">Salvar</button>
+        <button onclick="window.location.href='index.html'">Voltar</button>
+        
+        <p id = "mensagem-cadastro"></p>
+
+    </div>
+    
+
+    <script src="script.js"></script>
+    
+</body>
+</html>
